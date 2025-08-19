@@ -12,7 +12,7 @@
 
 3. Create AWS Lambda function. Runtime: Python 3.13 (latest), Timeout Config : 3 mins. (Since we are invoking models) Copy the code from app.py to respective AWS Lambda function created. Please make sure 'AdministratorAccess' permission is added to the AWS Lambda function. ( This make sures AWS Lambda function can access all AWS services)
 
-4. Default AWS Lambda has older version of boto3. Install latest boto3 in a python folder using below command and add it as a layer to AWS Lambda function. (Layers make sure which version of packages AWS Lambda need to be executed.) This is make sure latest boto3 is installed in AWS Lambda.
+4. Default AWS Lambda has older version of boto3. Install latest boto3 in a python folder using below command and add the zipped folder (boto3_layer.zip) as a layer to AWS Lambda function. (Layers make sure which version of packages AWS Lambda need to be executed.) This is make sure latest boto3 is installed in AWS Lambda.
 ```bash
 pip install boto3 -t python/   
 ```
